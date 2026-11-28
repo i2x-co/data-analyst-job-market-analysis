@@ -53,21 +53,11 @@ data-analyst-job-market-analysis/
 ├── scripts/               أكواد بايثون التي أنتجت كل ملفات data/clean وملف الإكسل ولوحة الويب
 ├── excel/                 الملف النهائي: Hala_Alharthi_Data.xlsx (7 أوراق، جداول Excel حقيقية، صفوف إجمالي، رسوم بيانية)
 ├── dashboard/             المصدر الكامل للوحة المؤشرات التفاعلية (HTML) + لقطة من لوحة Power BI
-├── presentation/          مصدر العرض التقديمي (12 شريحة) المستخدم لبناء عرضي Claude وCanva
+├── presentation/          العرض التقديمي (12 شريحة) + ملف PDF النهائي للتسليم
 └── powerbi/               ملاحظات حول ملف Power BI Desktop (.pbix) — أضيفيه هنا من جهازك
 ```
 
 راجعي ملف `README.md` داخل كل مجلد لتفاصيل إضافية.
-
----
-
-## 🖥️ الروابط الحيّة (Live Demos)
-
-| العنصر | الرابط |
-|---|---|
-| 📊 لوحة المؤشرات (Claude Artifact) | https://claude.ai/artifact/Fm31EAzMd3t8qRS5bgK38t |
-| 📽️ العرض التقديمي (Claude Slides) | https://claude.ai/artifact/J9vacoWWZtc3UYw2cT33fz |
-| 🎨 العرض التقديمي (Canva) | https://www.canva.com/d/SOMSrv5VI_01-mC |
 
 ---
 
@@ -107,7 +97,7 @@ python3 build_seniority_by_role.py
 **Deliverables:**
 - `excel/Hala_Alharthi_Data.xlsx` — 7-sheet documented workbook (real Excel Tables, totals rows, charts, full change log)
 - `dashboard/` — interactive HTML dashboard + a real Power BI Desktop dashboard (screenshot included; add the `.pbix` file to `powerbi/`)
-- `presentation/` — source of the 12-slide presentation ([Claude Slides](https://claude.ai/artifact/J9vacoWWZtc3UYw2cT33fz) · [Canva version](https://www.canva.com/d/SOMSrv5VI_01-mC))
+- `presentation/` — source of the 12-slide presentation plus the final PDF
 - `scripts/` — the Python ETL that produced every output from the raw CSVs, fully reproducible
 
 **Headline findings:** Python (44.9%) and SQL (43.5%) are the two most-requested skills, followed by Data Analysis (30.2%) and Machine Learning (24.8%). 84.2% of postings are US-based. Only 1.1% of postings target junior/entry-level candidates — the market overwhelmingly wants mid-level and above.
