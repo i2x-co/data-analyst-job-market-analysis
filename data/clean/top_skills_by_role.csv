@@ -1,0 +1,81 @@
+role_category,skill,n_postings,pct_within_role
+ML/AI Engineer,Machine Learning,721,71.9
+ML/AI Engineer,Python,667,66.5
+ML/AI Engineer,AWS,250,24.9
+ML/AI Engineer,Data Engineering,231,23.0
+ML/AI Engineer,Java,195,19.4
+ML/AI Engineer,Azure,189,18.8
+ML/AI Engineer,Data Science,176,17.5
+ML/AI Engineer,Communication,174,17.3
+ML/AI Engineer,Cloud Computing,163,16.3
+ML/AI Engineer,SQL,160,16.0
+Data Engineer,Python,1321,68.9
+Data Engineer,SQL,1176,61.4
+Data Engineer,Data Engineering,913,47.7
+Data Engineer,Spark,715,37.3
+Data Engineer,Java,678,35.4
+Data Engineer,AWS,656,34.2
+Data Engineer,Snowflake,646,33.7
+Data Engineer,Scala,631,32.9
+Data Engineer,Data Warehousing,609,31.8
+Data Engineer,Hadoop,553,28.9
+Other Data Role,SQL,673,27.8
+Other Data Role,Data Analysis,649,26.8
+Other Data Role,Python,549,22.7
+Other Data Role,Communication,477,19.7
+Other Data Role,Data Management,436,18.0
+Other Data Role,Communication Skills,394,16.3
+Other Data Role,Attention to Detail,348,14.4
+Other Data Role,Project Management,344,14.2
+Other Data Role,Data Governance,313,12.9
+Other Data Role,Problem Solving,307,12.7
+Data Analyst / BI,Data Analysis,1397,65.2
+Data Analyst / BI,SQL,1275,59.5
+Data Analyst / BI,Data Visualization,1070,50.0
+Data Analyst / BI,Python,902,42.1
+Data Analyst / BI,Tableau,828,38.7
+Data Analyst / BI,R,610,28.5
+Data Analyst / BI,Communication,607,28.3
+Data Analyst / BI,Power BI,509,23.8
+Data Analyst / BI,Data Analytics,481,22.5
+Data Analyst / BI,Project Management,446,20.8
+Database Admin/Dev,SQL,184,44.6
+Database Admin/Dev,Data Modeling,87,21.1
+Database Admin/Dev,Python,62,15.0
+Database Admin/Dev,AWS,58,14.0
+Database Admin/Dev,Communication Skills,49,11.9
+Database Admin/Dev,Communication,47,11.4
+Database Admin/Dev,ETL,45,10.9
+Database Admin/Dev,Data Warehousing,43,10.4
+Database Admin/Dev,Data Analysis,40,9.7
+Database Admin/Dev,Teamwork,33,8.0
+Manager/Director,Project Management,298,30.9
+Manager/Director,Communication,280,29.1
+Manager/Director,Data Management,273,28.3
+Manager/Director,SQL,270,28.0
+Manager/Director,Data Analysis,244,25.3
+Manager/Director,Python,186,19.3
+Manager/Director,Data Governance,173,18.0
+Manager/Director,Communication Skills,171,17.8
+Manager/Director,Problem Solving,147,15.3
+Manager/Director,Data Modeling,143,14.8
+Data Scientist,Python,785,79.2
+Data Scientist,Machine Learning,693,69.9
+Data Scientist,Data Science,680,68.6
+Data Scientist,SQL,566,57.1
+Data Scientist,R,465,46.9
+Data Scientist,Data Visualization,371,37.4
+Data Scientist,Statistics,353,35.6
+Data Scientist,Data Analysis,305,30.8
+Data Scientist,Communication,254,25.6
+Data Scientist,Data Mining,217,21.9
+Data Architect,Data Modeling,149,43.8
+Data Architect,SQL,132,38.8
+Data Architect,Data Governance,114,33.5
+Data Architect,Python,102,30.0
+Data Architect,Data Warehousing,101,29.7
+Data Architect,Data Integration,88,25.9
+Data Architect,AWS,87,25.6
+Data Architect,Data Quality,76,22.4
+Data Architect,Data Engineering,73,21.5
+Data Architect,Data Management,69,20.3

@@ -1,0 +1,35 @@
+role_category,seniority_level,n_postings
+Other Data Role,Mid / Not specified,1554
+Data Analyst / BI,Mid / Not specified,1280
+Manager/Director,Manager/Director/Executive,963
+Data Engineer,Senior,693
+Data Engineer,Mid / Not specified,651
+Data Analyst / BI,Senior,589
+Other Data Role,Senior,487
+Data Scientist,Senior,393
+ML/AI Engineer,Senior,385
+Data Engineer,Lead/Principal/Staff,365
+Data Scientist,Mid / Not specified,360
+Other Data Role,Lead/Principal/Staff,350
+ML/AI Engineer,Lead/Principal/Staff,253
+ML/AI Engineer,Mid / Not specified,246
+Data Architect,Mid / Not specified,244
+Database Admin/Dev,Mid / Not specified,211
+Database Admin/Dev,Senior,173
+Data Engineer,Manager/Director/Executive,173
+Data Analyst / BI,Lead/Principal/Staff,149
+Data Scientist,Lead/Principal/Staff,129
+ML/AI Engineer,Manager/Director/Executive,118
+Data Scientist,Manager/Director/Executive,101
+Data Analyst / BI,Manager/Director/Executive,79
+Data Architect,Senior,46
+Data Analyst / BI,Junior/Entry,45
+Data Architect,Lead/Principal/Staff,34
+Data Engineer,Junior/Entry,34
+Database Admin/Dev,Lead/Principal/Staff,22
+Other Data Role,Junior/Entry,17
+Data Architect,Manager/Director/Executive,16
+Other Data Role,Manager/Director/Executive,15
+Data Scientist,Junior/Entry,8
+Database Admin/Dev,Junior/Entry,7
+ML/AI Engineer,Junior/Entry,1
