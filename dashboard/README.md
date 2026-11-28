@@ -6,8 +6,6 @@
 
 `index.html` + ملفات JSON المرفقة (`top_skills.json`, `role_distribution.json`, `seniority_distribution.json`, `role_by_country.json`, `skills_by_role.json`, `seniority_by_role.json`) — لوحة مؤشرات ويب جاهزة للعرض مباشرة في أي متصفح، بدون أي تبعيات خارجية. نفس البيانات المعروضة في Power BI، لكن بصيغة HTML/JS بسيطة.
 
-**نسخة حيّة:** https://claude.ai/artifact/Fm31EAzMd3t8qRS5bgK38t
-
 ## 2. لوحة Power BI Desktop
 
 ملف `.pbix` الفعلي **غير موجود في هذا المستودع بعد** — هو موجود فقط على جهازك المحلي (Power BI Desktop). لإكمال المستودع:
