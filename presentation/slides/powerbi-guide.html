@@ -1,0 +1,19 @@
+<section id="powerbi-guide" dir="rtl" lang="ar" data-transition="fade">
+<div class="slide-head">
+<h2>دليل إعادة البناء في Power BI Desktop</h2>
+<p class="lede">نفس البيانات والمؤشرات المعروضة في اللوحة التفاعلية، بخطوات عملية داخل Power BI الحقيقي.</p>
+</div>
+<div class="cols-2-wide">
+<div class="steps">
+<div class="step"><div class="step-num">1</div><div><h3>استيراد البيانات</h3><p>Get Data → استيراد ملف Excel المرفق (تبويبات Postings_Clean وFact_Skill_Postings).</p></div></div>
+<div class="step"><div class="step-num">2</div><div><h3>العلاقات</h3><p>الإبقاء على Fact_Skill_Postings كجدول مسطّح مستقل، أو ربطه بـ Postings_Clean عبر job_link عند الحاجة لتوسيع التحليل.</p></div></div>
+<div class="step"><div class="step-num">3</div><div><h3>مقاييس DAX</h3><p>بناء Measures مثل Total Postings وNisba % لكل مهارة، بنفس منطق صيغ COUNTIFS في تبويب "المؤشرات".</p></div></div>
+</div>
+<div class="steps">
+<div class="step"><div class="step-num">4</div><div><h3>المرئيات</h3><p>شريطي أفقي لأعلى المهارات، دائري لتوزيع الفئات، شريطي مكدّس للفئة×الدولة، شريطي لمستوى الخبرة.</p></div></div>
+<div class="step"><div class="step-num">5</div><div><h3>الفلتر التفاعلي (Slicer)</h3><p>إضافة Slicer لعمود role_category وربطه بكل المرئيات عبر Edit Interactions — بنفس سلوك الفلتر في اللوحة الحية.</p></div></div>
+<div class="step"><div class="step-num">6</div><div><h3>التنسيق والنشر</h3><p>توحيد الألوان والخطوط، إضافة عنوان، ثم حفظ كملف .pbix ضمن حزمة التسليم النهائية.</p></div></div>
+</div>
+</div>
+<aside>هذه الخطوات تُنتج نفس تجربة اللوحة الحية المعروضة في الشريحة السابقة، لكن داخل Power BI Desktop الفعلي.</aside>
+</section>

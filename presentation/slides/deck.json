@@ -1,0 +1,20 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-11-27T12:00:00Z"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "سوق وظائف تحليل/علم البيانات - عرض المشروع",
+  "order": ["cover", "topic", "source", "cleaning", "skills", "roles", "seniority", "dashboard", "powerbi-guide", "insights", "recommendation", "closing"],
+  "sections": {
+    "s1": {"description": "العنوان والمقدمة", "start": "cover"},
+    "s2": {"description": "السؤال التحليلي والجهة المستفيدة", "start": "topic"},
+    "s3": {"description": "البيانات والمنهجية والتنظيف", "start": "source"},
+    "s4": {"description": "المؤشرات الرئيسية", "start": "skills"},
+    "s5": {"description": "اللوحة التفاعلية وبناؤها في Power BI", "start": "dashboard"},
+    "s6": {"description": "الرؤى والتوصية", "start": "insights"}
+  },
+  "faces": {
+    "tajawal": {"family": "Tajawal", "href": "https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap"}
+  },
+  "designSystems": []
+}
