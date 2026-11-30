@@ -1,28 +1,30 @@
-# البيانات | Data
+# Data
 
-## `raw/` — البيانات الخام (كما هي من Kaggle، بدون أي تعديل)
+**License:** ODC Attribution License (ODC-By) v1.0 — as officially stated on the dataset's [Kaggle](https://www.kaggle.com/datasets/asaniczka/data-science-job-postings-and-skills) page. Permits using, modifying, and redistributing the data freely, provided the original source is credited (Kaggle — Data Science Job Postings & Skills (2024) by asaniczka).
 
-| الملف | الوصف |
+## `raw/` — Raw data (exactly as downloaded from Kaggle, no changes)
+
+| File | Description |
 |---|---|
-| `job_postings.csv` | 12,217 إعلان وظيفة خام، 15 عمودًا أصليًا (العنوان، الشركة، الموقع، دولة/مدينة البحث، مصطلح البحث، تاريخ الظهور، ...) |
-| `job_skills.csv` | جدول مرتبط بـ `job_link` يحتوي المهارات المذكورة في كل إعلان (قبل أي توحيد لأسماء المهارات) |
+| `job_postings.csv` | 12,217 raw job postings, 15 original columns (title, company, location, search country/city, search term, date seen, ...) |
+| `job_skills.csv` | A table linked by `job_link` containing the skills mentioned in each posting (before any skill-name consolidation) |
 
-## `clean/` — بعد التنظيف والتصنيف (ناتج `scripts/build_clean_data.py`)
+## `clean/` — After cleaning and classification (output of `scripts/build_clean_data.py`)
 
-| الملف | الوصف |
+| File | Description |
 |---|---|
-| `postings_clean.csv` | 10,191 وظيفة ذات صلة فعلية (بعد استبعاد 16.6% عناوين غير متعلقة)، 12 عمودًا، مع عمودين مشتقّين: `role_category` (8 فئات) و`seniority_level` (5 مستويات) |
-| `skills_exploded.csv` | صيغة طويلة: صف لكل (وظيفة × مهارة)، أعلى 40 مهارة فقط |
-| `fact_skill_postings.csv` | جدول مسطّح (denormalized) جاهز لـ Power BI: صف لكل (وظيفة × مهارة) مع نسخ `role_category`/`seniority_level`/`search_country` داخل نفس الصف |
-| `skill_name_map.csv` | خريطة كل صيغة خام لاسم المهارة المعتمد (توحيد حالة الأحرف: 7,239 صيغة مكررة من أصل 59,478 مهارة قبل التوحيد) |
-| `top_skills_overall.csv` | ترتيب كل المهارات (51,623 مهارة فريدة بعد التوحيد، الذيل الطويل كاملًا) |
-| `top_skills_by_role.csv` | نفس الترتيب لكن مجزّأ حسب الفئة الوظيفية |
-| `role_by_country.csv` | عدد الوظائف لكل (فئة وظيفية × دولة بحث) |
-| `seniority_dist.csv` | توزيع الوظائف حسب (الفئة الوظيفية × مستوى الخبرة) |
-| `change_log.csv` | **السجل الكامل لكل قرار تنظيف** (14 بندًا): ماذا حُذف، لماذا، وما القيود المتبقية في البيانات |
+| `postings_clean.csv` | 10,191 genuinely relevant jobs (after excluding 16.6% unrelated titles), 12 columns, with two derived columns: `role_category` (8 categories) and `seniority_level` (5 levels) |
+| `skills_exploded.csv` | Long format: one row per (job × skill), top 40 skills only |
+| `fact_skill_postings.csv` | A denormalized flat table ready for Power BI: one row per (job × skill), with `role_category`/`seniority_level`/`search_country` copied into the same row |
+| `skill_name_map.csv` | A map of every raw skill variant to its adopted canonical name — three passes: (1) stripping stray characters ("*" marks, curly quotes, trailing periods) then normalizing letter case (7,245 duplicate variants out of 59,266 raw tokens), (2) merging near-duplicate skills sharing a "Skills"/"skill" suffix such as `Communication`/`Communication Skills` (288 groups), and (3) merging spacing variants such as `Problem Solving`/`Problemsolving` and `Power BI`/`PowerBI` (710 groups, without touching symbols like +/# so that, for example, C, C++, and C# are not mixed together) |
+| `top_skills_overall.csv` | Ranking of every skill (50,396 unique skills after all consolidation passes, the full long tail) |
+| `top_skills_by_role.csv` | The same ranking, broken down by role category |
+| `role_by_country.csv` | Job count by (role category × search country) |
+| `seniority_dist.csv` | Job distribution by (role category × seniority level) |
+| `change_log.csv` | **The full record of every cleaning decision** (17 entries): what was removed, why, and what limitations remain in the data |
 
-## أهم القيود الموثّقة في `change_log.csv`
+## Key limitations documented in `change_log.csv`
 
-- عمود `job_type` شديد الانحياز (12,188 Onsite مقابل 18 Remote و11 Hybrid فقط) — لم يُعتمد كمحور تحليل رئيسي.
-- `first_seen` يغطي 6 أيام فقط (2024-01-12 إلى 2024-01-17) — لا يصلح لبناء مؤشر اتجاه زمني طويل المدى.
-- تحليل المهارات في اللوحات يركّز على أعلى 40 مهارة فقط لتبقى اللوحة قابلة للقراءة، مع الإبقاء على القائمة الكاملة في `top_skills_overall.csv`.
+- The `job_type` column is heavily skewed (12,188 Onsite vs. only 18 Remote and 11 Hybrid) — not used as a primary analytical axis.
+- `first_seen` covers only 6 days (2024-01-12 to 2024-01-17) — not suitable for building a long-term trend metric.
+- The skills analysis in the dashboards focuses on only the top 40 skills to keep the dashboard readable, while the full list remains available in `top_skills_overall.csv`.
