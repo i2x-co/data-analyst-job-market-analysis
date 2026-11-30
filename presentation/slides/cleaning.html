@@ -1,21 +1,22 @@
-<section id="cleaning" dir="rtl" lang="ar" data-transition="fade">
+<section id="cleaning" dir="ltr" lang="en" data-transition="fade">
 <div class="slide-head">
-<h2>الفحص والتنظيف</h2>
-<p class="lede">تنظيف كامل في Excel مع Power Query لدمج وتجهيز الجداول، وتوثيق كل خطوة برقم ووصف في تبويب "التوثيق".</p>
+<h2>Inspection &amp; Cleaning</h2>
+<p class="lede">Full cleaning done in Excel with Power Query to merge and prepare the tables, with every step numbered and documented in the "Documentation" tab.</p>
 </div>
 <div class="cols-2-wide">
 <div class="steps">
-<div class="step"><div class="step-num">1</div><div><h3>حذف أعمدة وتكرار</h3><p>إزالة 5 أعمدة ميتاداتا تقنية لا تخدم السؤال، والتحقق من خلو job_link من أي تكرار.</p></div></div>
-<div class="step"><div class="step-num">2</div><div><h3>قيم فارغة ونصوص</h3><p>تعويض القيم الفارغة، وتنظيف المسافات الزائدة في النصوص (67 قيمة مُعدّلة).</p></div></div>
-<div class="step"><div class="step-num">3</div><div><h3>تحديد نطاق البيانات</h3><p>استبعاد 2,026 سجلًا (16.6%) لمسميات غير متعلقة فعليًا بالتحليل/علم البيانات رغم ظهورها في السحب الآلي.</p></div></div>
-<div class="step"><div class="step-num">4</div><div><h3>مؤشرات مشتقة</h3><p>بناء عمودي الفئة الوظيفية (8 فئات) ومستوى الخبرة (5 مستويات) من العنوان الوظيفي.</p></div></div>
-<div class="step"><div class="step-num">5</div><div><h3>توحيد أسماء المهارات</h3><p>دمج الصيغ المكررة بفروق حالة الأحرف — طال 7,239 من أصل 51,623 اسم مهارة.</p></div></div>
+<div class="step"><div class="step-num">1</div><div><h3>Remove columns &amp; duplicates</h3><p>Removed 5 technical metadata columns that don't serve the question, and verified job_link has no duplicates.</p></div></div>
+<div class="step"><div class="step-num">2</div><div><h3>Blanks &amp; text</h3><p>Filled blank values, and trimmed extra whitespace in text fields (67 values adjusted).</p></div></div>
+<div class="step"><div class="step-num">3</div><div><h3>Scoping the data</h3><p>Excluded 2,026 records (16.6%) for titles not actually related to data analysis/science despite surfacing in the automated crawl.</p></div></div>
+<div class="step"><div class="step-num">4</div><div><h3>Derived fields</h3><p>Built the role-category (8 categories) and seniority-level (5 levels) columns from the job title.</p></div></div>
+<div class="step"><div class="step-num">5</div><div><h3>Cleaning skill text &amp; case normalization</h3><p>Removed stray characters ("*" marks, curly quotes, trailing periods), then merged variants differing only in letter case — affecting 7,245 of 51,405 skill names.</p></div></div>
+<div class="step"><div class="step-num">6</div><div><h3>Merging near-duplicate &amp; similar skills</h3><p>Merged names with the same meaning differing only by a "Skills" suffix or spacing, without touching +/# symbols — 998 groups, bringing the final count to 50,396 unique skills.</p></div></div>
 </div>
 <div style="display:flex;flex-direction:column;gap:24px">
-<div class="kpi"><div class="kpi-label">قبل التنظيف</div><div class="kpi-value" style="color:var(--muted);font-size:46px">12,217</div><div class="kpi-note">سجل وظيفي خام</div></div>
-<div class="kpi"><div class="kpi-label">بعد التنظيف والتحديد</div><div class="kpi-value">10,191</div><div class="kpi-note">سجل وظيفي ذو صلة فعلية بالموضوع</div></div>
+<div class="kpi"><div class="kpi-label">Before cleaning</div><div class="kpi-value" style="color:var(--muted);font-size:46px">12,217</div><div class="kpi-note">raw job records</div></div>
+<div class="kpi"><div class="kpi-label">After cleaning &amp; scoping</div><div class="kpi-value">10,191</div><div class="kpi-note">job records genuinely relevant to the topic</div></div>
 </div>
 </div>
-<p class="source">التفاصيل الكاملة لكل خطوة موثّقة رقميًا في تبويب "التوثيق" بملف الإكسل النهائي المرفق.</p>
-<aside>خطوات الدمج والتحويل نُفّذت عبر Power Query، وكل خطوة تنظيف موثقة بالتسلسل والسبب في ملف الإكسل.</aside>
+<p class="source">Full details for every step are numbered in the "Documentation" tab of the attached final Excel file.</p>
+<aside>The merge and transform steps were done via Power Query, and every cleaning step is documented in sequence with its reasoning in the Excel file.</aside>
 </section>
