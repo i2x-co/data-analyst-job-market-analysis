@@ -1,7 +1,7 @@
-# العرض التقديمي | Presentation
+# Presentation
 
-`slides/` — المصدر الكامل (HTML + CSS + JSON) للعرض المكوّن من 12 شريحة: الغلاف، الموضوع والسؤال التحليلي، منهجية التنظيف، أبرز النتائج (المهارات، الفئات الوظيفية، مستوى الخبرة)، لوحة المؤشرات، دليل Power BI، والتوصية الختامية.
+`slides/` — the full source (HTML + CSS + JSON) for the 13-slide deck: cover, topic & research question, data source, **license & scope limitations**, cleaning methodology, headline findings (skills, role categories, seniority level), the dashboard, a Power BI build guide, and the closing recommendation.
 
-## ملف التسليم (PDF)
+## Submission file (PDF)
 
-ملف العرض النهائي بصيغة PDF موجود في هذا المجلد: `Hala_Alharthi_Presentation.pdf` — وهو النسخة الجاهزة للتسليم والطباعة، ويطابق محتوى الشرائح المصدرية أعلاه.
+The final presentation file in PDF form lives in this folder: `Hala_Alharthi_Presentation.pdf` — the version ready for submission and printing, matching the source slides above.
