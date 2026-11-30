@@ -90,7 +90,7 @@
     background: var(--color-panel); color: var(--color-fg); cursor: pointer;
   }
   .filter-chip.active { background: var(--color-fg); color: var(--color-panel); border-color: var(--color-fg); }
-  .role-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-lg) 0; direction: rtl; }
+  .role-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-lg) 0; direction: ltr; }
   details { margin-top: var(--cds-gap-sm); }
   details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
   table.data-table { border-collapse: collapse; width: 100%; margin-top: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); direction: ltr; }
@@ -98,49 +98,49 @@
   footer { margin-top: var(--cds-gap-xl); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); border-top: 1px solid var(--color-border-line); padding-top: var(--cds-gap-md); }
 </style>
 
-<div class="wrap" dir="rtl" lang="ar">
+<div class="wrap" dir="ltr" lang="en">
   <header>
-    <h1>سوق وظائف تحليل وعلم البيانات عالميًا</h1>
+    <h1>Data Analyst / Data Science Job Market Worldwide</h1>
     <p class="subtitle">
-      من بين <span data-source="total_postings" data-draw="subtitle-total">—</span> إعلان وظيفي حقيقي، تتصدّر
+      Out of <span data-source="total_postings" data-draw="subtitle-total">—</span> real job postings,
       "<span data-source="top_skills" data-field="skill" data-row="0" data-draw="subtitle-skill">—</span>"
-      قائمة المهارات المطلوبة بنسبة
-      <span data-source="top_skills" data-field="pct" data-row="0" data-draw="subtitle-pct">—</span>٪.
+      tops the list of in-demand skills at
+      <span data-source="top_skills" data-field="pct" data-row="0" data-draw="subtitle-pct">—</span>%.
     </p>
   </header>
 
-  <section class="filter-bar" id="role-filter" aria-label="تصفية حسب الفئة الوظيفية"></section>
+  <section class="filter-bar" id="role-filter" aria-label="Filter by role category"></section>
   <p class="role-note" id="role-note-wrap" data-draw="role-note-wrap" hidden>
-    تمت التصفية حسب الفئة: <b data-draw="role-note-name"></b> —
-    <span data-source="role_distribution" data-field="n_postings" data-draw="role-note-n">—</span> إعلانًا
-    (<span data-source="role_distribution" data-field="pct" data-draw="role-note-pct">—</span>٪ من الإجمالي)
+    Filtered by category: <b data-draw="role-note-name"></b> —
+    <span data-source="role_distribution" data-field="n_postings" data-draw="role-note-n">—</span> postings
+    (<span data-source="role_distribution" data-field="pct" data-draw="role-note-pct">—</span>% of total)
   </p>
 
   <section class="kpi-row">
     <div class="kpi-card">
-      <div class="kpi-label">إجمالي الوظائف المحلّلة (بعد الفلترة)</div>
+      <div class="kpi-label">Total jobs analyzed (after filtering)</div>
       <div class="kpi-value" data-source="total_postings" data-draw="kpi-total">—</div>
-      <div class="kpi-note">من أصل 12,217 سجلًا خامًا</div>
+      <div class="kpi-note">out of 12,217 raw records</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">المهارة الأكثر طلبًا</div>
+      <div class="kpi-label">Most in-demand skill</div>
       <div class="kpi-value"><span data-source="top_skills" data-field="skill" data-row="0" data-draw="kpi-skill-name">—</span></div>
       <div class="kpi-note"><span data-source="top_skills" data-field="pct" data-row="0" data-draw="kpi-skill-pct">—</span></div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">مهارة "ناعمة" ضمن العشر الأوائل</div>
+      <div class="kpi-label">A "soft" skill in the top 10</div>
       <div class="kpi-value"><span data-source="top_skills" data-field="skill" data-where="skill=Communication" data-draw="kpi-comm-name">—</span></div>
       <div class="kpi-note"><span data-source="top_skills" data-field="pct" data-where="skill=Communication" data-draw="kpi-comm-pct">—</span></div>
     </div>
   </section>
 
   <section id="skills">
-    <h2>أعلى المهارات المطلوبة <span style="font-weight:normal;color:var(--color-fg-muted)">(تتفاعل مع فلتر الفئة أعلاه)</span></h2>
+    <h2>Top Skills in Demand <span style="font-weight:normal;color:var(--color-fg-muted)">(interacts with the category filter above)</span></h2>
     <div class="chart-card" data-source="top_skills skills_by_role">
-      <svg data-draw="chart-skills" role="img" aria-label="أعلى المهارات المطلوبة في إعلانات الوظائف"></svg>
+      <svg data-draw="chart-skills" role="img" aria-label="Most in-demand skills in job postings"></svg>
     </div>
     <details>
-      <summary>عرض كجدول</summary>
+      <summary>View as table</summary>
       <table class="data-table" data-source="top_skills" data-row-key="skill">
         <thead><tr><th data-field="skill">Skill</th><th data-field="n_postings">Postings</th><th data-field="pct">% of postings</th></tr></thead>
         <tbody data-draw="table-skills"></tbody>
@@ -149,38 +149,38 @@
   </section>
 
   <section id="roles">
-    <h2>توزيع الفئات الوظيفية (role_category)</h2>
+    <h2>Role Category Breakdown (role_category)</h2>
     <div class="chart-card" data-source="role_distribution">
-      <svg data-draw="chart-roles" role="img" aria-label="توزيع الفئات الوظيفية"></svg>
+      <svg data-draw="chart-roles" role="img" aria-label="Role category breakdown"></svg>
     </div>
   </section>
 
   <section id="country">
-    <h2>التوزيع حسب الدولة (أعلى 4 دول) <span style="font-weight:normal;color:var(--color-fg-muted)">(تتفاعل مع فلتر الفئة أعلاه)</span></h2>
+    <h2>Breakdown by Country (top 4) <span style="font-weight:normal;color:var(--color-fg-muted)">(interacts with the category filter above)</span></h2>
     <div class="chart-card" data-source="role_by_country">
-      <svg data-draw="chart-country" role="img" aria-label="الفئات الوظيفية حسب الدولة"></svg>
+      <svg data-draw="chart-country" role="img" aria-label="Role categories by country"></svg>
     </div>
   </section>
 
   <section id="skillsbyrole">
-    <h2>أعلى 5 مهارات لكل فئة وظيفية رئيسية</h2>
+    <h2>Top 5 Skills for Each Main Role Category</h2>
     <div class="small-multiples" data-source="skills_by_role">
-      <div class="sm-panel"><h3>Data Analyst / BI</h3><svg data-draw="chart-role-analyst" role="img" aria-label="أعلى 5 مهارات لمحلل البيانات"></svg></div>
-      <div class="sm-panel"><h3>Data Scientist</h3><svg data-draw="chart-role-scientist" role="img" aria-label="أعلى 5 مهارات لعالم البيانات"></svg></div>
-      <div class="sm-panel"><h3>Data Engineer</h3><svg data-draw="chart-role-engineer" role="img" aria-label="أعلى 5 مهارات لمهندس البيانات"></svg></div>
-      <div class="sm-panel"><h3>ML/AI Engineer</h3><svg data-draw="chart-role-mlai" role="img" aria-label="أعلى 5 مهارات لمهندس التعلم الآلي"></svg></div>
+      <div class="sm-panel"><h3>Data Analyst / BI</h3><svg data-draw="chart-role-analyst" role="img" aria-label="Top 5 skills for Data Analyst"></svg></div>
+      <div class="sm-panel"><h3>Data Scientist</h3><svg data-draw="chart-role-scientist" role="img" aria-label="Top 5 skills for Data Scientist"></svg></div>
+      <div class="sm-panel"><h3>Data Engineer</h3><svg data-draw="chart-role-engineer" role="img" aria-label="Top 5 skills for Data Engineer"></svg></div>
+      <div class="sm-panel"><h3>ML/AI Engineer</h3><svg data-draw="chart-role-mlai" role="img" aria-label="Top 5 skills for ML/AI Engineer"></svg></div>
     </div>
   </section>
 
   <section id="seniority">
-    <h2>توزيع مستوى الخبرة <span style="font-weight:normal;color:var(--color-fg-muted)">(تتفاعل مع فلتر الفئة أعلاه)</span></h2>
+    <h2>Seniority Level Breakdown <span style="font-weight:normal;color:var(--color-fg-muted)">(interacts with the category filter above)</span></h2>
     <div class="chart-card short" data-source="seniority_distribution seniority_by_role">
-      <svg data-draw="chart-seniority" role="img" aria-label="توزيع مستوى الخبرة"></svg>
+      <svg data-draw="chart-seniority" role="img" aria-label="Seniority level breakdown"></svg>
     </div>
   </section>
 
   <footer>
-    <p>المصدر: Kaggle — Data Science Job Postings &amp; Skills (2024) (بواسطة asaniczka). البيانات لقطة من 12–17 يناير 2024 (12,217 إعلان وظيفي خام). بعد فحص العناوين الوظيفية استُبعد 2,026 سجلًا غير ذي صلة فعليًا بتحليل/علم البيانات (تفاصيل كاملة في Sources وفي ملف الإكسل المرفق). لوحة المهارات تركّز على أعلى 40 مهارة تكرارًا من أصل أكثر من 51 ألف مهارة فريدة.</p>
+    <p>Source: Kaggle — Data Science Job Postings &amp; Skills (2024) (by asaniczka). The data is a snapshot from Jan 12–17, 2024 (12,217 raw job postings). After reviewing job titles, 2,026 records not actually relevant to data analysis/science were excluded (full details in Sources and in the attached Excel file). The skills dashboard focuses on the top 40 most-frequent skills out of more than 50,000 unique skills (after merging duplicate and similar variants of the same skill).</p>
   </footer>
 </div>
 
@@ -311,7 +311,7 @@
 
   // ---- Role filter (chips) ----
   var ROLE_OPTIONS = ['All', 'Data Analyst / BI', 'Data Scientist', 'Data Engineer', 'ML/AI Engineer'];
-  var ROLE_LABELS = { All: 'كل الفئات' };
+  var ROLE_LABELS = { All: 'All' };
   var filterBar = document.getElementById('role-filter');
   ROLE_OPTIONS.forEach(function (role) {
     var btn = document.createElement('button');
@@ -384,7 +384,7 @@
   });
   dash.draw('kpi-skill-pct', function (el) {
     var sk = dash.data('top_skills');
-    el.textContent = (sk.status === 'ok' && sk.data[0]) ? (fmtPct(+sk.data[0].pct) + ' من الوظائف') : '—';
+    el.textContent = (sk.status === 'ok' && sk.data[0]) ? (fmtPct(+sk.data[0].pct) + ' of postings') : '—';
   });
   function findRow(id, field, value) {
     var d = dash.data(id);
@@ -397,7 +397,7 @@
   });
   dash.draw('kpi-comm-pct', function (el) {
     var row = findRow('top_skills', 'skill', 'Communication');
-    el.textContent = row ? (fmtPct(+row.pct) + ' من الوظائف تطلبها') : '—';
+    el.textContent = row ? (fmtPct(+row.pct) + ' of postings require it') : '—';
   });
 
   // ---- Chart: top skills ----
@@ -408,7 +408,7 @@
       if (dr.status !== 'ok') return;
       var rowsR = dr.data.filter(function (r) { return r.role_category === role; })
         .sort(function (a, b) { return +b.n_postings - +a.n_postings; })
-        .map(function (r) { return { label: r.skill, value: +r.n_postings, pctLabel: fmtPct(+r.pct_within_role) + ' ضمن الفئة' }; });
+        .map(function (r) { return { label: r.skill, value: +r.n_postings, pctLabel: fmtPct(+r.pct_within_role) + ' within category' }; });
       hbar(el, rowsR, { color: function () { return dash.colors[0]; } });
       return;
     }
@@ -448,7 +448,7 @@
     if (role) {
       var rowsR = d.data.filter(function (r) { return r.role_category === role; })
         .sort(function (a, b) { return +b.n_postings - +a.n_postings; })
-        .map(function (r) { return { label: r.country, value: +r.n_postings, pctLabel: (+r.n_postings).toLocaleString() + ' إعلانًا' }; });
+        .map(function (r) { return { label: r.country, value: +r.n_postings, pctLabel: (+r.n_postings).toLocaleString() + ' postings' }; });
       hbar(el, rowsR, { color: function () { return dash.colors[0]; }, leftMargin: 170 });
       return;
     }
@@ -502,7 +502,7 @@
       if (dr.status !== 'ok') return;
       var rowsR = SEN_ORDER.map(function (s) {
         var rec = dr.data.find(function (r) { return r.role_category === role && r.seniority_level === s; });
-        return { label: s, value: rec ? +rec.n_postings : 0, pctLabel: rec ? fmtPct(+rec.pct_within_role) + ' ضمن الفئة' : '0%' };
+        return { label: s, value: rec ? +rec.n_postings : 0, pctLabel: rec ? fmtPct(+rec.pct_within_role) + ' within category' : '0%' };
       });
       hbar(el, rowsR, { color: function () { return dash.colors[0]; }, leftMargin: 180 });
       return;
