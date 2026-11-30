@@ -1,19 +1,19 @@
-<section id="powerbi-guide" dir="rtl" lang="ar" data-transition="fade">
+<section id="powerbi-guide" dir="ltr" lang="en" data-transition="fade">
 <div class="slide-head">
-<h2>دليل إعادة البناء في Power BI Desktop</h2>
-<p class="lede">نفس البيانات والمؤشرات المعروضة في اللوحة التفاعلية، بخطوات عملية داخل Power BI الحقيقي.</p>
+<h2>How the attached Power BI (.pbix) file was built</h2>
+<p class="lede">The real <code>powerbi/Hala_Alharthi_Dashboard.pbix</code> file is included in the submission package, built with the same data and metrics shown in the interactive dashboard, following the steps below.</p>
 </div>
 <div class="cols-2-wide">
 <div class="steps">
-<div class="step"><div class="step-num">1</div><div><h3>استيراد البيانات</h3><p>Get Data → استيراد ملف Excel المرفق (تبويبات Postings_Clean وFact_Skill_Postings).</p></div></div>
-<div class="step"><div class="step-num">2</div><div><h3>العلاقات</h3><p>الإبقاء على Fact_Skill_Postings كجدول مسطّح مستقل، أو ربطه بـ Postings_Clean عبر job_link عند الحاجة لتوسيع التحليل.</p></div></div>
-<div class="step"><div class="step-num">3</div><div><h3>مقاييس DAX</h3><p>بناء Measures مثل Total Postings وNisba % لكل مهارة، بنفس منطق صيغ COUNTIFS في تبويب "المؤشرات".</p></div></div>
+<div class="step"><div class="step-num">1</div><div><h3>Import the data</h3><p>Get Data → import the attached Excel file (Postings_Clean and Fact_Skill_Postings tabs).</p></div></div>
+<div class="step"><div class="step-num">2</div><div><h3>Relationships</h3><p>Keep Fact_Skill_Postings as an independent flat table, or link it to Postings_Clean via job_link when the analysis needs to be extended.</p></div></div>
+<div class="step"><div class="step-num">3</div><div><h3>DAX measures</h3><p>Built Measures such as Total Postings and % Share for each skill, matching the same COUNTIFS logic used in the "Metrics" tab.</p></div></div>
 </div>
 <div class="steps">
-<div class="step"><div class="step-num">4</div><div><h3>المرئيات</h3><p>شريطي أفقي لأعلى المهارات، دائري لتوزيع الفئات، شريطي مكدّس للفئة×الدولة، شريطي لمستوى الخبرة.</p></div></div>
-<div class="step"><div class="step-num">5</div><div><h3>الفلتر التفاعلي (Slicer)</h3><p>إضافة Slicer لعمود role_category وربطه بكل المرئيات عبر Edit Interactions — بنفس سلوك الفلتر في اللوحة الحية.</p></div></div>
-<div class="step"><div class="step-num">6</div><div><h3>التنسيق والنشر</h3><p>توحيد الألوان والخطوط، إضافة عنوان، ثم حفظ كملف .pbix ضمن حزمة التسليم النهائية.</p></div></div>
+<div class="step"><div class="step-num">4</div><div><h3>Visuals</h3><p>A horizontal bar for top skills, a pie chart for category distribution, a stacked bar for category × country, and a bar for seniority level.</p></div></div>
+<div class="step"><div class="step-num">5</div><div><h3>Interactive Filter (Slicer)</h3><p>Added a Slicer on the role_category column and linked it to every visual via Edit Interactions — matching the live dashboard's filter behavior.</p></div></div>
+<div class="step"><div class="step-num">6</div><div><h3>Formatting &amp; publishing</h3><p>Unified colors and fonts, added a title, then saved as a .pbix file as part of the final submission package.</p></div></div>
 </div>
 </div>
-<aside>هذه الخطوات تُنتج نفس تجربة اللوحة الحية المعروضة في الشريحة السابقة، لكن داخل Power BI Desktop الفعلي.</aside>
+<aside>These steps reproduce the same experience as the live dashboard shown on the previous slide, but inside actual Power BI Desktop.</aside>
 </section>
